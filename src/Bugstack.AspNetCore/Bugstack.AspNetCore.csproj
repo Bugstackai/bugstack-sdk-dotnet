@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Bugstack.AspNetCore</RootNamespace>
+    <PackageId>Bugstack.AspNetCore</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Bugstack</Authors>
+    <Company>Bugstack</Company>
+    <Description>Reports every ASP.NET Core request that fails with a 5xx to Bugstack, with the route template that served it.</Description>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageProjectUrl>https://bugstack.ai</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Bugstackai/bugstack-sdk-dotnet</RepositoryUrl>
+    <PackageTags>errors;error-monitoring;exceptions;aspnetcore;bugstack</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\Bugstack\Bugstack.csproj" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
